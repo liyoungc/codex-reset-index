@@ -9,14 +9,14 @@
 - **Reset Tension 0–100** live (time rise + signal burst → zero on confirmed reset)
 - Classifier for post/reply/image text: `public/classify.js`
 - Build/validate green; `dist/` ready to publish
-- **Not deployed**; no git remote yet
+- **GitHub:** https://github.com/liyoungc/codex-reset-index (`main` pushed)
+- **Not deployed** to a public URL yet
 
 ## What’s next (pick one)
 
-1. **Deploy** — Cloudflare Pages or Vercel → `npm run build`, output `dist`
-2. **GitHub** — `git init` + `gh repo create liyoungc/codex-reset-index` (ask before public)
-3. **Watcher** — cron that pulls `@thsottiaux`, runs `classifySignal`, PR-appends to `signals.json` / `resets.json`
-4. **Hydrate** — fill null `announced_at` on older community-tracker rows via X API
+1. **Deploy** — Cloudflare Pages or Vercel → `npm run build`, output `dist` (or root `public` + sync-data)
+2. **Watcher** — cron that pulls `@thsottiaux`, runs `classifySignal`, PR-appends to `signals.json` / `resets.json`
+3. **Hydrate** — fill null `announced_at` on older community-tracker rows via X API
 
 ## Commands
 
