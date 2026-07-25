@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "title": "Suggestive oracle signals",
+    "description": "Posts/replies/images that raise Reset Tension without necessarily being a confirmed reset. Wiped from the live score once a confirmed reset lands after them.",
+    "last_researched": "2026-07-25",
+    "strengths": {
+      "hard": "Explicit commit: reset coming / pressed / lands in next hour",
+      "soft": "Hint or policy chatter that primes the community",
+      "image": "Media-forward; weak or no text — needs OCR/context",
+      "meta": "Jokes about resets; low predictive value"
+    }
+  },
+  "signals": [
+    {
+      "id": "2026-07-23-codexy",
+      "at": "2026-07-23T04:14:30Z",
+      "channel": "post",
+      "strength": "soft",
+      "text": "Unbelievable excited for what’s coming together. Tomorrow is feeling codexy",
+      "post_id": "2080144499716800513",
+      "post_url": "https://x.com/thsottiaux/status/2080144499716800513",
+      "note": "Soft vibe — not a reset commit, small tension nudge"
+    },
+    {
+      "id": "2026-07-20-resets-continue",
+      "at": "2026-07-20T04:19:26Z",
+      "channel": "reply",
+      "strength": "soft",
+      "text": "Don’t really mind it! The resets will continue",
+      "post_id": "2079058575440359695",
+      "post_url": "https://x.com/thsottiaux/status/2079058575440359695",
+      "note": "Policy/meta continuation — not a new button press"
+    },
+    {
+      "id": "2026-07-19-filter",
+      "at": "2026-07-19T20:14:56Z",
+      "channel": "reply",
+      "strength": "meta",
+      "text": "I have a filter on the word reset, worry not",
+      "post_id": "2078936647518097638",
+      "post_url": "https://x.com/thsottiaux/status/2078936647518097638",
+      "note": "Meta joke — intentionally low weight"
+    },
+    {
+      "id": "2026-07-15-poll-9m",
+      "at": "2026-07-15T05:59:46Z",
+      "channel": "post",
+      "strength": "soft",
+      "text": "Embarrassment of riches. But looks like we might hit 9M soon. Should we reset…?",
+      "post_id": "2077271889626706300",
+      "post_url": "https://x.com/thsottiaux/status/2077271889626706300",
+      "note": "Pre-9M soft teaser; wiped after 2026-07-16 hard reset"
+    },
+    {
+      "id": "2026-07-09-babe-reply",
+      "at": "2026-07-09T19:09:06Z",
+      "channel": "reply",
+      "strength": "hard",
+      "text": "No need to call me babe. Reset will be coming this afternoon",
+      "post_id": "2075296200761418073",
+      "post_url": "https://x.com/thsottiaux/status/2075296200761418073",
+      "note": "Classic hard teaser in a reply — no word Codex required"
+    },
+    {
+      "id": "2026-07-09-sol-twice",
+      "at": "2026-07-09T05:30:53Z",
+      "channel": "post",
+      "strength": "hard",
+      "text": "To celebrate GPT-5.6 Sol, we will reset the rate limits again (twice)…",
+      "post_id": "2075452680760443190",
+      "post_url": "https://x.com/thsottiaux/status/2075452680760443190",
+      "note": "Hard multi-reset promise"
+    },
+    {
+      "id": "2026-07-15-not-a-reset",
+      "at": "2026-07-15T02:01:50Z",
+      "channel": "post",
+      "strength": "meta",
+      "text": "Thinking I am about to announce a reset. But no. I’m just scrolling twitter…",
+      "post_id": "2077212009071075330",
+      "post_url": "https://x.com/thsottiaux/status/2077212009071075330",
+      "note": "Explicit anti-signal — kept as meta so detectors learn false positives"
+    },
+    {
+      "id": "2026-05-31-5m-teaser",
+      "at": "2026-05-31T05:59:10Z",
+      "channel": "post",
+      "strength": "hard",
+      "text": "Five million users would agree. Resetting the limits tomorrow morning to celebrate.",
+      "post_id": "2060964284117782996",
+      "post_url": "https://x.com/thsottiaux/status/2060964284117782996",
+      "note": "Hard teaser with morning timing"
+    },
+    {
+      "id": "2026-05-16-evening-promise",
+      "at": "2026-05-16T00:31:50Z",
+      "channel": "post",
+      "strength": "hard",
+      "text": "I will reset usage limits this evening.",
+      "post_id": "2055446089957036402",
+      "post_url": "https://x.com/thsottiaux/status/2055446089957036402",
+      "note": "Hard teaser hours before apply"
+    },
+    {
+      "id": "2026-04-09-growth-teaser",
+      "at": "2026-04-09T19:33:58Z",
+      "channel": "post",
+      "strength": "soft",
+      "text": "At the current codex growth pace, we will owe you all another reset in less than two weeks.",
+      "post_id": "2042325164902531427",
+      "post_url": "https://x.com/thsottiaux/status/2042325164902531427",
+      "note": "Long-horizon soft — decays before it matters"
+    }
+  ]
+}

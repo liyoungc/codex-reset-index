@@ -1,0 +1,18 @@
+{
+  "name": "codex-reset-index",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Index of OpenAI Codex usage-limit resets announced by @thsottiaux",
+  "scripts": {
+    "sync-data": "mkdir -p public/data && cp data/resets.json public/data/resets.json && cp data/resets.json public/resets.json && cp data/signals.json public/data/signals.json && cp data/signals.json public/signals.json",
+    "dev": "npm run sync-data && npx --yes serve public -l 4173",
+    "build": "npm run sync-data && node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "classify": "node scripts/classify-demo.mjs",
+    "preview": "npm run build && npx --yes serve dist -l 4174"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

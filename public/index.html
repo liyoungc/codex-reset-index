@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codex Reset Index — @thsottiaux</title>
+  <meta name="description" content="Chronicle of every OpenAI Codex usage-limit reset announced by Tibo (@thsottiaux). Source-linked, filterable, agent-ready." />
+  <meta name="theme-color" content="#1a1410" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#ledger">Skip to ledger</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">Unofficial community chronicle</p>
+      <h1>Codex Reset Index</h1>
+      <p class="lede">
+        Every Codex usage-limit blessing is (usually) <em>預告</em> by
+        <a href="https://x.com/thsottiaux" target="_blank" rel="noopener">@thsottiaux</a>
+        first. Tension rises with time, bursts on suggestive posts/replies/images,
+        and zeros after a confirmed reset.
+      </p>
+      <div class="header-meta" id="header-meta" aria-live="polite">
+        Loading reset ledger…
+      </div>
+    </div>
+    <aside class="ticker" aria-label="Latest reset">
+      <div class="ticker-label">Last blessing</div>
+      <div class="ticker-body" id="latest-ticker">—</div>
+    </aside>
+  </header>
+
+  <section class="tension-panel" id="tension-panel" aria-label="Reset tension index 0 to 100">
+    <div class="tension-main">
+      <div class="tension-head">
+        <p class="tension-eyebrow">Reset tension</p>
+        <p class="tension-label" id="tension-label">—</p>
+      </div>
+      <div class="tension-meter" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="tension-meter">
+        <div class="tension-track">
+          <div class="tension-fill" id="tension-fill"></div>
+          <div class="tension-markers" aria-hidden="true">
+            <span>0</span><span>25</span><span>50</span><span>75</span><span>100</span>
+          </div>
+        </div>
+        <div class="tension-score" id="tension-score">—</div>
+      </div>
+      <div class="tension-breakdown" id="tension-breakdown"></div>
+    </div>
+    <div class="tension-side">
+      <div class="spark-wrap">
+        <p class="tension-eyebrow">Last 6 weeks</p>
+        <svg class="spark" id="tension-spark" viewBox="0 0 320 72" preserveAspectRatio="none" aria-hidden="true"></svg>
+      </div>
+      <div class="signal-feed" id="signal-feed" aria-label="Active signals"></div>
+    </div>
+  </section>
+
+  <section class="stats" id="stats" aria-label="Summary stats"></section>
+
+  <section class="controls" aria-label="Filters">
+    <div class="control-row">
+      <label class="search-wrap">
+        <span class="sr-only">Search</span>
+        <input type="search" id="search" placeholder="Search quotes, milestones, post IDs…" autocomplete="off" />
+      </label>
+      <div class="filters" id="kind-filters" role="group" aria-label="Filter by kind"></div>
+    </div>
+    <div class="control-row secondary">
+      <label>
+        Status
+        <select id="status-filter">
+          <option value="all">All</option>
+          <option value="confirmed" selected>Confirmed resets</option>
+          <option value="policy">Policy only</option>
+          <option value="teaser">Teasers</option>
+        </select>
+      </label>
+      <label>
+        Sort
+        <select id="sort">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+        </select>
+      </label>
+      <p class="result-count" id="result-count"></p>
+    </div>
+  </section>
+
+  <main id="ledger" class="ledger" aria-label="Reset events"></main>
+
+  <section class="classify-lab" id="classify-lab" aria-label="Signal classifier lab">
+    <h2>Signal lab</h2>
+    <p class="lab-lede">Paste a post or reply. The classifier scores hard / soft / image / meta — replies and non-“Codex” text are allowed.</p>
+    <label class="lab-label" for="lab-input">
+      <span class="sr-only">Post text</span>
+      <textarea id="lab-input" rows="3" placeholder="e.g. No need to call me babe. Reset will be coming this afternoon"></textarea>
+    </label>
+    <div class="lab-row">
+      <label class="lab-check"><input type="checkbox" id="lab-reply" /> reply</label>
+      <label class="lab-check"><input type="checkbox" id="lab-media" /> has image</label>
+      <button type="button" class="lab-btn" id="lab-run">Classify</button>
+    </div>
+    <pre class="lab-out" id="lab-out" aria-live="polite">—</pre>
+  </section>
+
+  <section class="how" id="how">
+    <h2>How Tibo’s resets work (field notes)</h2>
+    <div class="how-grid">
+      <article>
+        <h3>1. The oracle posts</h3>
+        <p>Almost every global Codex usage reset is announced on X by <strong>Tibo (@thsottiaux)</strong>, Codex &amp; ChatGPT at OpenAI. Community lore: if he types “reset,” the button is near.</p>
+      </article>
+      <article>
+        <h3>2. Hard vs banked</h3>
+        <p>Early culture = instant hard reset. After June 2026 feedback, OpenAI added <strong>banked resets</strong> you apply on your schedule (desktop first, later web/mobile). Under launch pressure they sometimes still auto-apply for infra predictability.</p>
+      </article>
+      <article>
+        <h3>3. Why they happen</h3>
+        <p>Milestones (every +1M toward 10M, pledged Apr 2026), outages, usage-drain bugs, model launches (Sol), holidays, and pure vibes (“Oops… I did it again”).</p>
+      </article>
+      <article>
+        <h3>4. Not official</h3>
+        <p>This is a fan/community index, not an OpenAI product. Always verify live quota in Codex settings. Peer tracker: <a href="https://codex-resets.com/" target="_blank" rel="noopener">codex-resets.com</a>.</p>
+      </article>
+      <article>
+        <h3>5. Tension 0–100</h3>
+        <p><strong>Time</strong> climbs after each confirmed reset (asymptotic toward ~62). <strong>Burst</strong> spikes on hard/soft/image/meta signals (replies count; “Codex” not required). Score <strong>zeros</strong> when a confirmed reset lands. Heuristic, not prophecy.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>
+      Data last researched <span id="researched-date">—</span>.
+      Source of truth: posts by
+      <a href="https://x.com/thsottiaux" target="_blank" rel="noopener">@thsottiaux</a>.
+      Cross-checked against community tracker lists.
+    </p>
+    <p class="footer-links">
+      <a href="./data/resets.json">raw JSON</a>
+      ·
+      <a href="https://github.com/openai/codex" target="_blank" rel="noopener">openai/codex</a>
+      ·
+      <a href="./HANDOFF.md">agent handoff</a>
+    </p>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
